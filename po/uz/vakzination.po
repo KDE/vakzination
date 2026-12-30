@@ -39,7 +39,7 @@ msgstr "Sağayiş (%1)"
 #: certificatesmodel.cpp:196
 #, kde-format
 msgid "Empty file url"
-msgstr "Fayl manzili boş"
+msgstr "Fayl manzili böş"
 
 #: certificatesmodel.cpp:200
 #, kde-format
